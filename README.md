@@ -8,6 +8,13 @@
 <br />
 
 &emsp;&emsp;**meeee:**
+<br />
+
+&emsp;&emsp;<img 
+  src="https://upload.wikimedia.org/wikipedia/commons/a/a8/NestJS.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  alt="nestjs logo"
+  width="20px"
+  height="20px" /> &nbsp;Nest.js Backend Engineer &nbsp;
 
 &emsp;&emsp;🥈 &nbsp;2nd place, National Transport Hackathon 2026 ([EasyPay](https://github.com/Vuek0/easypay), <br />⠀⠀⠀GPS-based bus fare payment)<sub>`25.000.000 UZS`</sub>
 
