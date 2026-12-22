@@ -1,9 +1,9 @@
 <img width="2482" height="1000" alt="03298ab0bbb529578187e5abe4aedf7d_8073591210807805450" src="https://github.com/user-attachments/assets/0b441dce-2b14-482d-a8b3-fac9ad162f0e" />
 
 <!-- ### Muhammad Nuriakhmedov -->
-<br />
+<br /><br />
 
-<img src="zzz-zzzero_2.gif" alt="cats dancing" align="left" />
+<img src="zzz-zzzero_2.gif" alt="zzz_gif" align="left" />
 
 <br />
 
