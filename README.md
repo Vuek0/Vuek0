@@ -8,21 +8,14 @@
 <br />
 
 &emsp;&emsp;**meeee:**
-<br />
 
-&emsp;&emsp;<img 
-  src="https://upload.wikimedia.org/wikipedia/commons/a/a8/NestJS.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
-  alt="nestjs logo"
-  width="20px"
-  height="20px" /> &nbsp;Nest.js Backend Engineer &nbsp;
+&emsp;&emsp;<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/NestJS.svg" alt="NestJS" width="20" height="20" align="absmiddle" /> &nbsp;NestJS Backend Engineer
 
-&emsp;&emsp;🥈 &nbsp;2nd place, National Transport Hackathon 2026 ([EasyPay](https://github.com/Vuek0/easypay), <br />⠀⠀⠀GPS-based bus fare payment)<sub>`25.000.000 UZS`</sub>
+&emsp;&emsp;<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Silver_medal_icon.svg/1280px-Silver_medal_icon.svg.png" alt="Silver medal" width="20" height="20" align="absmiddle" /> &nbsp;2nd place, National Transport Hackathon 2026 ([EasyPay](https://github.com/Vuek0/easypay), GPS-based bus fare payment) &nbsp;<sub>`25,000,000 UZS`</sub>
 
-&emsp;&emsp;📍 &nbsp;Tashkent, Uzbekistan &nbsp;<sub>`UTC+5`</sub>
+&emsp;&emsp;<img src="https://www.iconpacks.net/icons/2/free-location-icon-2955-thumb.png" alt="Location" width="20" height="20" align="absmiddle" /> &nbsp;Tashkent, Uzbekistan &nbsp;<sub>`UTC+5`</sub>
 
-&emsp;&emsp;🗣️ &nbsp;Russian &nbsp;<sub>`native`</sub>
-
-&emsp;&emsp;🔤 &nbsp;English &nbsp;<sub>`IELTS 7.0`</sub>
+&emsp;&emsp;<img src="https://img.icons8.com/color/48/graduation-cap.png" alt="Teaching" width="20" height="20" align="absmiddle" /> &nbsp;Taught programming for 2 years &nbsp;<sub>`ITSTEP Academy`</sub>
 
 <br clear="left" />
 <br />
@@ -32,3 +25,4 @@
 <a href="https://t.me/Vuek0"><img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="16" /></a> <a href="https://t.me/Vuek0"><code>telegram</code></a> &nbsp;
 <a href="https://linkedin.com/in/muhammad-nuriakhmedov"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="16" /></a> <a href="https://linkedin.com/in/muhammad-nuriakhmedov"><code>linkedin</code></a> &nbsp;
 <a href="mailto:vueko.eruko@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="16" /></a> <a href="mailto:vueko.eruko@gmail.com"><code>email</code></a> &nbsp;
+
